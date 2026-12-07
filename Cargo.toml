@@ -111,7 +111,7 @@ rustix = { version = "1.1.6", features = ["fs", "process", "system"] }
 # no second copy of the bindings is built; only the features named here are
 # compiled, and none of them brings another crate.
 [target.'cfg(windows)'.dependencies]
-windows-sys = { version = "0.61.2", features = [
+windows-sys = { version = "0.101.0", features = [
     "Wdk_Foundation",
     "Wdk_Storage_FileSystem",
     "Win32_Security",
@@ -151,7 +151,7 @@ toml = "1.2.3"
 # version as the library's own, so no second copy of the bindings is built;
 # the feature is unified with the library's for the test builds only.
 [target.'cfg(windows)'.dev-dependencies]
-windows-sys = { version = "0.61.2", features = ["Win32_System_LibraryLoader"] }
+windows-sys = { version = "0.101.0", features = ["Win32_System_LibraryLoader"] }
 
 [lints.rust]
 # Every item, public or private, is documented (see also the Clippy lint
