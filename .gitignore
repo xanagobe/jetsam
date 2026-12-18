@@ -47,6 +47,7 @@ Icon[]
 .DS_Store
 .trash/
 .agent/logs/
+.agent/
 
 # Python build, test and coverage artefacts.
 __pycache__/
